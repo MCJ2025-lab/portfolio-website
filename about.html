@@ -1,56 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Miguel Jose | Portfolio</title>
-    <meta name="description" content="About Miguel Jose — BSIT student specializing in multimedia and video editing, Blender 3D artist, and freelance video editor on Upwork.">
-    <meta property="og:title" content="About - Miguel Jose | Portfolio">
-    <meta property="og:description" content="About Miguel Jose — BSIT student specializing in multimedia and video editing, Blender 3D artist, and freelance video editor on Upwork.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="me.jpg">
-    <link rel="icon" type="image/png" href="MWM.png">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Miguel Jose</title>
+  <meta name="description" content="About Miguel Jose, BSIT graduate specializing in multimedia and video editing, Blender 3D artist, and freelance video editor on Upwork." />
+  <meta property="og:title" content="About | Miguel Jose" />
+  <meta property="og:description" content="About Miguel Jose, BSIT graduate specializing in multimedia and video editing, Blender 3D artist, and freelance video editor on Upwork." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/me.jpg" />
+  <link rel="icon" type="image/png" href="assets/MWM.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Miguel Jose Home">
+        <svg class="brand-mark" viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M50 5L92 28V82L50 105L8 82V28L50 5Z" stroke="currentColor" stroke-width="7" stroke-linejoin="miter" />
+          <path d="M24 36V76M37 26V84M50 14V96M63 26V84M76 36V76" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" />
+        </svg>
+        <span class="brand-name">Miguel Jose</span>
+      </a>
 
-    <nav class="top-nav">
-        <a href="index.html"><img src="MWM.png" class="logo" alt="Company Logo"></a>
-        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="creations.html">Creations</a></li>
-            <li><a href="projects.html">Projects</a></li>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Index</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="creations.html">Creations</a></li>
         </ul>
-        <div class="nav-backdrop"></div>
-    </nav>
-
-    <div class="about-page">
-        <h1>About Me</h1>
-        
-        <div class="about-content">
-            <div class="profile-picture-container">
-                <img src="me.jpg" alt="A picture of Miguel Jose">
-            </div>
-            <div class="profile-text">
-                <h2>Miguel Jose</h2>
-                <p><strong>Age:</strong> <span id="age"></span> (Born April 15, 1999)</p>
-                <p><strong>Education:</strong> Bachelor of Science in Information Technology, AMA Computer College — Parañaque City. All academic requirements completed (degree conferral: November 2026).</p>
-                <p><strong>Specialization:</strong> I specialize in Multimedia and Video Editing. My passion is to learn and create 3D low-poly documentaries using Blender.</p>
-                <p><strong>Experience:</strong> I am an active freelancer on Upwork with a proven track record of successful projects, handling both video editing tasks and managing other editors for various clients.</p>
-                <p><strong>Currently Learning:</strong> I'm actively enhancing my skills in Adobe After Effects and Blender. It's only a matter of time until I master these powerful tools!</p>
-                <a href="https://www.upwork.com/freelancers/~0124ed25698aaa5ad9?mp_source=share" target="_blank" class="button-link"><span></span>View My Upwork Profile</a>
-            </div>
-        </div>
+      </nav>
+      <div class="nav-backdrop"></div>
     </div>
+  </header>
 
-    <footer class="site-footer">
-        <p>&copy; 2026 Miguel Jose. All rights reserved.</p>
-    </footer>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-inner">
+          <span class="eyebrow reveal-ltr" data-delay="0">Biography</span>
+          <h1 class="page-title reveal-ltr" data-delay="90">About Miguel Jose</h1>
+          <p class="lead-text reveal-ltr" data-delay="170">
+            Multimedia specialist, freelance video editor, Blender 3D artist, and practical web app builder based in Parañaque City, Philippines.
+          </p>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <div class="container"><hr class="rule reveal-line" /></div>
+
+    <section class="about-section">
+      <div class="container">
+        <div class="about-grid" style="margin-top: 32px;">
+          <div class="portrait-frame reveal-ltr" data-delay="120">
+            <img src="assets/me.jpg" alt="Portrait of Miguel Jose" />
+            <div class="portrait-caption">
+              <span>MIGUEL JOSE</span>
+              <span>PARAÑAQUE, PH</span>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="section-heading reveal-ltr" data-delay="180">Background &amp; Craft</h2>
+            <div class="bio-details">
+              <div class="bio-row reveal-ltr">
+                <div class="bio-label">Age</div>
+                <div class="bio-value"><span id="age">27</span> (Born April 15, 1999)</div>
+              </div>
+              <div class="bio-row reveal-ltr">
+                <div class="bio-label">Education</div>
+                <div class="bio-value">
+                  Bachelor of Science in Information Technology, AMA Computer College, Parañaque City. Graduated November 25, 2026.
+                </div>
+              </div>
+              <div class="bio-row reveal-ltr">
+                <div class="bio-label">Specialization</div>
+                <div class="bio-value">
+                  Multimedia and Video Editing, with a deep passion for learning and creating 3D low-poly documentaries using Blender.
+                </div>
+              </div>
+              <div class="bio-row reveal-ltr">
+                <div class="bio-label">Experience</div>
+                <div class="bio-value">
+                  Active freelancer on Upwork with a proven track record of successful projects, handling both hands-on video editing tasks and managing other editors for various clients.
+                </div>
+              </div>
+              <div class="bio-row reveal-ltr">
+                <div class="bio-label">Currently Learning</div>
+                <div class="bio-value">
+                  Actively advancing skills in Adobe After Effects and Blender to push visual storytelling, motion graphics, and 3D documentary production even further.
+                </div>
+              </div>
+            </div>
+
+            <div class="btn-group reveal-ltr" style="margin-top: 32px;">
+              <a href="https://www.upwork.com/freelancers/~0124ed25698aaa5ad9?mp_source=share" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View My Upwork Profile ↗</a>
+              <a href="projects.html" class="btn btn-outline">See Web Projects</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Miguel Jose. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Index</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="creations.html">Creations</a>
+        <a href="https://www.upwork.com/freelancers/~0124ed25698aaa5ad9?mp_source=share" target="_blank" rel="noopener noreferrer">Upwork ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>

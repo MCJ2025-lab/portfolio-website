@@ -1,144 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Creations - Miguel Jose | Portfolio</title>
-    <meta name="description" content="A showcase of Miguel Jose's video editing and multimedia projects: 3D animation, After Effects motion graphics, whiteboard animation, and more.">
-    <meta property="og:title" content="Creations - Miguel Jose | Portfolio">
-    <meta property="og:description" content="A showcase of Miguel Jose's video editing and multimedia projects: 3D animation, After Effects motion graphics, whiteboard animation, and more.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="MWM.png">
-    <link rel="icon" type="image/png" href="MWM.png">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creations | Miguel Jose</title>
+  <meta name="description" content="A showcase of Miguel Jose's video editing and multimedia projects: 3D animation, After Effects motion graphics, whiteboard animation, and more." />
+  <meta property="og:title" content="Creations | Miguel Jose" />
+  <meta property="og:description" content="3D animation, After Effects motion graphics, whiteboard animation, and more." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/MWM.png" />
+  <link rel="icon" type="image/png" href="assets/MWM.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Miguel Jose Home">
+        <svg class="brand-mark" viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M50 5L92 28V82L50 105L8 82V28L50 5Z" stroke="currentColor" stroke-width="7" stroke-linejoin="miter" />
+          <path d="M24 36V76M37 26V84M50 14V96M63 26V84M76 36V76" stroke="currentColor" stroke-width="6.5" stroke-linecap="square" />
+        </svg>
+        <span class="brand-name">Miguel Jose</span>
+      </a>
 
-    <nav class="top-nav">
-        <a href="index.html"><img src="MWM.png" class="logo" alt="Company Logo"></a>
-        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="creations.html">Creations</a></li>
-            <li><a href="projects.html">Projects</a></li>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Index</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="creations.html" class="active">Creations</a></li>
         </ul>
-        <div class="nav-backdrop"></div>
-    </nav>
-
-    <div class="gallery-page">
-        <h1>My Creations</h1>
-        <p class="gallery-subtitle">A collection of my video projects.</p>
-
-        <section class="creation-section">
-            <h2>3D Animation</h2>
-            <div class="gallery-grid">
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/F-BTrHZ3H-4" title="3D Animation - Donut" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Donut</p>
-                </div>
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/rUQN8lSYy80" title="3D Animation - Low Poly Forest" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Low Poly Forest</p>
-                </div>
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/AFKIsmmz_4I" title="3D Animation - Squishy Cat" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Squishy Cat</p>
-                </div>
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/JHZiQFfj2w4" title="3D Animation - Human Test" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Human Test</p>
-                </div>
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/1uLe4DCdj68" title="3D Animation - Ocean Simulation" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Ocean Simulation</p>
-                </div>
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/F1TDW8wEgug" title="3D Animation - Forest Glide" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Forest Glide</p>
-                </div>
-                <div class="video-item vertical">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/oQuDg9sC1ic" title="3D Animation - Bottle Ad" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Bottle Ad</p>
-                </div>
-                <div class="video-item vertical">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/dHTFwnAE_mA" title="3D Animation - Car Edit" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Car Edit</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="creation-section">
-            <h2>After Effects</h2>
-            <div class="gallery-grid">
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/-IjDdQ9vzpQ" title="After Effects - Motion Graphics" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Motion Graphics</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="creation-section">
-            <h2>Whiteboard Animation</h2>
-            <div class="gallery-grid">
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/WTmBFsN8lxQ" title="Whiteboard Animation - The Fastest Way You Can Live Off Dividends" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">The Fastest Way You Can Live Off Dividends</p>
-                </div>
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/vQS_o6hJEDQ" title="Whiteboard Animation - How to Invest In Stocks For Beginners" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">How to Invest In Stocks For Beginners</p>
-                </div>
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/m2GKnCSXs88" title="Whiteboard Animation - Dividend Investing for Beginners Step by Step" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Dividend Investing for Beginners Step by Step</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="creation-section">
-            <h2>Animation</h2>
-            <div class="gallery-grid">
-                <div class="video-item">
-                    <div class="video-embed">
-                        <iframe src="https://www.youtube-nocookie.com/embed/fXbsinBCx38" title="Animation - Ancient Living" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                    </div>
-                    <p class="video-description">Ancient Living</p>
-                </div>
-            </div>
-        </section>
+      </nav>
+      <div class="nav-backdrop"></div>
     </div>
+  </header>
 
-    <footer class="site-footer">
-        <p>&copy; 2026 Miguel Jose. All rights reserved.</p>
-    </footer>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-inner">
+          <span class="eyebrow reveal-ltr" data-delay="0">Archive &middot; 13 Works</span>
+          <h1 class="page-title reveal-ltr" data-delay="90">Motion &amp; 3D Creations</h1>
+          <p class="lead-text reveal-ltr" data-delay="170">
+            A curated collection of Blender 3D animations, After Effects motion graphics, whiteboard explainers, and short-form edits. Click any piece to watch in theater mode.
+          </p>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <div class="container"><hr class="rule reveal-line" /></div>
+
+    <section class="creations-section">
+      <div class="container">
+        <!-- Category Filters -->
+        <div class="filter-bar reveal-ltr" role="tablist" aria-label="Filter creations by category">
+          <button class="filter-btn active" data-filter="all">All (13)</button>
+          <button class="filter-btn" data-filter="3d">3D Animation (8)</button>
+          <button class="filter-btn" data-filter="ae">After Effects (1)</button>
+          <button class="filter-btn" data-filter="whiteboard">Whiteboard (3)</button>
+          <button class="filter-btn" data-filter="animation">Animation (1)</button>
+        </div>
+
+        <!-- Video Grid -->
+        <div class="creations-grid">
+          <!-- 3D Animation -->
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="F-BTrHZ3H-4" data-video-title="3D Animation: Donut" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/F-BTrHZ3H-4/hqdefault.jpg" alt="3D Animation - Donut" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Donut</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="rUQN8lSYy80" data-video-title="3D Animation: Low Poly Forest" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/rUQN8lSYy80/hqdefault.jpg" alt="3D Animation - Low Poly Forest" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Low Poly Forest</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="AFKIsmmz_4I" data-video-title="3D Animation: Squishy Cat" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/AFKIsmmz_4I/hqdefault.jpg" alt="3D Animation - Squishy Cat" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Squishy Cat</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="JHZiQFfj2w4" data-video-title="3D Animation: Human Test" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/JHZiQFfj2w4/hqdefault.jpg" alt="3D Animation - Human Test" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Human Test</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="1uLe4DCdj68" data-video-title="3D Animation: Ocean Simulation" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/1uLe4DCdj68/hqdefault.jpg" alt="3D Animation - Ocean Simulation" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Ocean Simulation</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="F1TDW8wEgug" data-video-title="3D Animation: Forest Glide" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/F1TDW8wEgug/hqdefault.jpg" alt="3D Animation - Forest Glide" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Forest Glide</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="oQuDg9sC1ic" data-video-title="3D Animation: Bottle Ad (Vertical)" data-vertical="true">
+              <img src="https://i.ytimg.com/vi/oQuDg9sC1ic/hqdefault.jpg" alt="3D Animation - Bottle Ad" loading="lazy" />
+              <span class="format-badge">9:16 SHORT</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Bottle Ad</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="3d">
+            <button class="video-thumb-btn" data-video-id="dHTFwnAE_mA" data-video-title="3D Animation: Car Edit (Vertical)" data-vertical="true">
+              <img src="https://i.ytimg.com/vi/dHTFwnAE_mA/hqdefault.jpg" alt="3D Animation - Car Edit" loading="lazy" />
+              <span class="format-badge">9:16 SHORT</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">3D Animation</span>
+              <h2 class="video-title">Car Edit</h2>
+            </div>
+          </article>
+
+          <!-- After Effects -->
+          <article class="video-card reveal-ltr" data-category="ae">
+            <button class="video-thumb-btn" data-video-id="-IjDdQ9vzpQ" data-video-title="After Effects: Motion Graphics" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/-IjDdQ9vzpQ/hqdefault.jpg" alt="After Effects - Motion Graphics" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">After Effects</span>
+              <h2 class="video-title">Motion Graphics</h2>
+            </div>
+          </article>
+
+          <!-- Whiteboard Animation -->
+          <article class="video-card reveal-ltr" data-category="whiteboard">
+            <button class="video-thumb-btn" data-video-id="WTmBFsN8lxQ" data-video-title="Whiteboard: The Fastest Way You Can Live Off Dividends" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/WTmBFsN8lxQ/hqdefault.jpg" alt="The Fastest Way You Can Live Off Dividends" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">Whiteboard Animation</span>
+              <h2 class="video-title">The Fastest Way You Can Live Off Dividends</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="whiteboard">
+            <button class="video-thumb-btn" data-video-id="vQS_o6hJEDQ" data-video-title="Whiteboard: How to Invest In Stocks For Beginners" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/vQS_o6hJEDQ/hqdefault.jpg" alt="How to Invest In Stocks For Beginners" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">Whiteboard Animation</span>
+              <h2 class="video-title">How to Invest In Stocks For Beginners</h2>
+            </div>
+          </article>
+
+          <article class="video-card reveal-ltr" data-category="whiteboard">
+            <button class="video-thumb-btn" data-video-id="m2GKnCSXs88" data-video-title="Whiteboard: Dividend Investing for Beginners Step by Step" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/m2GKnCSXs88/hqdefault.jpg" alt="Dividend Investing for Beginners Step by Step" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">Whiteboard Animation</span>
+              <h2 class="video-title">Dividend Investing for Beginners Step by Step</h2>
+            </div>
+          </article>
+
+          <!-- Animation -->
+          <article class="video-card reveal-ltr" data-category="animation">
+            <button class="video-thumb-btn" data-video-id="fXbsinBCx38" data-video-title="Animation: Ancient Living" data-vertical="false">
+              <img src="https://i.ytimg.com/vi/fXbsinBCx38/hqdefault.jpg" alt="Animation - Ancient Living" loading="lazy" />
+              <span class="format-badge">16:9</span>
+              <span class="video-play-overlay"><span class="play-pill">▶ Play</span></span>
+            </button>
+            <div class="video-card-body">
+              <span class="video-cat">Animation</span>
+              <h2 class="video-title">Ancient Living</h2>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Video Player -->
+  <div id="video-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div id="lightbox-dialog" class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span id="lightbox-title" class="lightbox-title">Video</span>
+        <button id="lightbox-close" class="lightbox-close" aria-label="Close video">Close ✕</button>
+      </div>
+      <div id="lightbox-frame-wrap" class="lightbox-frame-wrap"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Miguel Jose. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Index</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="creations.html">Creations</a>
+        <a href="https://www.upwork.com/freelancers/~0124ed25698aaa5ad9?mp_source=share" target="_blank" rel="noopener noreferrer">Upwork ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
 </body>
 </html>
