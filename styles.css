@@ -252,8 +252,22 @@ main {
 }
 
 @media (max-width: 768px) {
+  .header-inner {
+    gap: 0;
+  }
+
+  .header-inner nav {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    pointer-events: none;
+    z-index: 110;
+  }
+
   .nav-toggle {
     display: flex;
+    margin-left: auto;
   }
 
   .nav-links {
@@ -287,8 +301,10 @@ main {
 
   .nav-backdrop {
     position: fixed;
-    inset: 0;
     top: 72px;
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 72px);
     background: rgba(24, 24, 27, 0.32);
     z-index: 105;
   }
